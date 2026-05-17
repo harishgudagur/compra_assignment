@@ -1,0 +1,90 @@
+{
+  "rootNodes": ["artboard"],
+  "nodes": {
+    "artboard": {
+      "type": "artboard",
+      "name": "Main Artboard",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1080,
+      "nx": 0,
+      "ny": 0,
+      "nw": 1,
+      "nh": 1,
+      "children": ["bg", "product", "headline", "discountBadge", "cta"],
+      "data": { "backgroundColor": "#f7f6f2" },
+      "style": {}
+    },
+    "bg": {
+      "type": "image",
+      "name": "Background",
+      "x": 0,
+      "y": 0,
+      "width": 1080,
+      "height": 1080,
+      "nx": 0,
+      "ny": 0,
+      "nw": 1,
+      "nh": 1,
+      "data": { "src": "https://via.placeholder.com/1080x1080" },
+      "style": {}
+    },
+    "product": {
+      "type": "image",
+      "name": "Product Image",
+      "x": 240,
+      "y": 180,
+      "width": 600,
+      "height": 600,
+      "nx": 0.2222,
+      "ny": 0.1667,
+      "nw": 0.5556,
+      "nh": 0.5556,
+      "data": { "src": "https://via.placeholder.com/600" },
+      "style": {}
+    },
+    "headline": {
+      "type": "text",
+      "name": "Headline",
+      "x": 120,
+      "y": 40,
+      "width": 840,
+      "height": 120,
+      "nx": 0.1111,
+      "ny": 0.0370,
+      "nw": 0.7778,
+      "nh": 0.1111,
+      "data": { "content": "Luxury Comfort, Surprisingly Attainable" },
+      "style": { "fontSize": 48, "color": "#111111", "fontWeight": "700" }
+    },
+    "discountBadge": {
+      "type": "shape",
+      "name": "Discount Badge",
+      "x": 780,
+      "y": 260,
+      "width": 180,
+      "height": 180,
+      "nx": 0.7222,
+      "ny": 0.2407,
+      "nw": 0.1667,
+      "nh": 0.1667,
+      "data": { "content": "20% OFF" },
+      "style": { "backgroundColor": "#ff4757", "color": "#ffffff", "borderRadius": "50%", "fontSize": 28 }
+    },
+    "cta": {
+      "type": "text",
+      "name": "Offer Note",
+      "x": 120,
+      "y": 820,
+      "width": 840,
+      "height": 100,
+      "nx": 0.1111,
+      "ny": 0.7593,
+      "nw": 0.7778,
+      "nh": 0.0926,
+      "data": { "content": "Limited time offer" },
+      "style": { "fontSize": 32, "color": "#333333" }
+    }
+  }
+}
