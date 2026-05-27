@@ -13,8 +13,7 @@ const port = process.env.PORT || 3002;
 const clientDistPath = path.resolve(__dirname, '../client/dist');
 const allowedOrigins = [
   process.env.CLIENT_ORIGIN,
-  'http://localhost:5173',
-  'http://127.0.0.1:5173'
+  'https://compra-assignment-x3zx.onrender.com',
 ].filter(Boolean);
 
 app.use(
